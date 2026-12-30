@@ -1,0 +1,134 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "maintainer",
+    "name": "Mohammad Maizied Hasan Majumder (Lorapok Labs)",
+    "email": "admin@lorapok.tech",
+    "description": "Bangladesh-based software engineer and founder of Lorapok Labs, maintaining public open-source developer tools and desktop utilities. The lead project for this request is Cursor Curse Monitor; the remaining listed projects are maintained portfolio projects, not claims of equivalent adoption.",
+    "webpageUrl": {
+      "url": "https://github.com/Maijied"
+    }
+  },
+  "projects": [
+    {
+      "guid": "cursor-curse-monitor",
+      "name": "Cursor Curse Monitor by Lorapok",
+      "description": "Independent usage and budget monitoring for Cursor AI, including billing-cycle visibility and browser companion tooling. The previously verified aggregate distribution count was 49,800 downloads across Open VSX, VS Code Marketplace and GitHub Releases; this is historical download evidence, not a current active-user count.",
+      "webpageUrl": {
+        "url": "https://github.com/Maijied/Cursor-Curse-Monitor-by-Lorapok"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Maijied/Cursor-Curse-Monitor-by-Lorapok"
+      },
+      "licenses": [
+        "spdx:GPL-3.0-or-later",
+        "spdx:MPL-2.0"
+      ],
+      "tags": [
+        "developer-tools",
+        "monitoring",
+        "extensions"
+      ]
+    },
+    {
+      "guid": "kirocrew-control",
+      "name": "Kiro Crew Control",
+      "description": "Dashboard and read-only MCP server for project discovery and workstation status, with a separate Linux desktop utility.",
+      "webpageUrl": {
+        "url": "https://github.com/Maijied/kirocrew-control"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Maijied/kirocrew-control"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "developer-tools",
+        "mcp",
+        "linux"
+      ]
+    },
+    {
+      "guid": "portable-ai-studio",
+      "name": "Lorapok Portable AI Studio",
+      "description": "Portable, offline-first interface for running local AI workloads with a lightweight local server and self-contained frontend.",
+      "webpageUrl": {
+        "url": "https://github.com/Lorapok/lorapok-portable-ai-studio"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Lorapok/lorapok-portable-ai-studio"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "developer-tools",
+        "local-first",
+        "ai"
+      ]
+    },
+    {
+      "guid": "nocatch",
+      "name": "NoCatch",
+      "description": "Open-source tooling for exporting users' own NotebookLM artifacts and organizing media and documents.",
+      "webpageUrl": {
+        "url": "https://github.com/Lorapok/nocatch"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Lorapok/nocatch"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "data-portability",
+        "developer-tools"
+      ]
+    },
+    {
+      "guid": "lorapok-instar",
+      "name": "Lorapok Instar",
+      "description": "Linux desktop multi-account workspace with process pooling, hibernation and protected local state.",
+      "webpageUrl": {
+        "url": "https://github.com/Lorapok/lorapok-instar"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Lorapok/lorapok-instar"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "linux",
+        "desktop",
+        "developer-tools"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "contact-maintainer",
+        "type": "other",
+        "description": "Contact the maintainer to arrange an approved grant disbursement method and required documentation privately. No bank account data is published."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "oss-sustainability",
+        "status": "active",
+        "name": "Open-source sustainability",
+        "description": "Proposed one-time funding request: USD 6,000 for maintenance and compatibility; USD 2,000 for security and regression testing; USD 1,000 for documentation and community support; USD 1,000 for release and test infrastructure. Cursor Curse Monitor is the lead project.",
+        "amount": 10000,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "contact-maintainer"
+        ]
+      }
+    ]
+  }
+}
